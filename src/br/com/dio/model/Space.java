@@ -3,15 +3,15 @@ package br.com.dio.model;
 public class Space {
     //Attributes
     private Integer actual;
-    private final int expectec;
+    private final int expected;
     private final boolean fixed;
 
     //Constructor
-    public Space(final int expectec,final boolean fixed) {
-        this.expectec = expectec;
+    public Space(final int expected,final boolean fixed) {
+        this.expected = expected;
         this.fixed = fixed;
         if (fixed) {
-            actual = expectec;
+            actual = expected;
         }
     }
 
@@ -26,7 +26,7 @@ public class Space {
     }
 
     public int getExpected() {
-        return expectec;
+        return expected;
     }
 
     public boolean isFixed() {
